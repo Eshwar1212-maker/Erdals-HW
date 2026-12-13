@@ -1,0 +1,1 @@
+pythonstats = { "guesses": [], "total_attempts": 0, "won": False }
